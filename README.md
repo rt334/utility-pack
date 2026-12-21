@@ -31,9 +31,9 @@
 ## 构建
 使用 `C:\dsh\build-mods.ps1`（javac --release 17 + D8 desugar，classpath 为 Mindustry jar），产物输出到 `C:\dsh\new\UtilityPack.jar`（同时含 PC 的 `.class` 与 Android 的 `classes.dex`，兼容 PC 与 Android）。
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
-
 ## 版本历史
 - **a0.1.1.0**：新增自动更新系统（游戏内一键下载安装，CDN 加速）
 - **a0.1.0.1**：冲突检测仅识别已启用的 Silicon；更换模组图标
 - **a0.1.0.0**：方块搜索 + 多人暂停
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
